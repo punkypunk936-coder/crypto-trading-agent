@@ -1,13 +1,90 @@
 {
-  "classifications": {},
+  "classifications": {
+    "CORRECT_PASS": 35,
+    "MISSED_WIN": 54
+  },
   "data_dir": "/Users/manvinderarora/Library/Application Support/crypto_trading_agent_runtime",
-  "decision_rows": 212,
-  "episodes": 212,
-  "generated_at": 1796801363,
+  "decision_rows": 786,
+  "episodes": 786,
+  "generated_at": 1796823163,
   "horizon_minutes": 720,
   "interval": "5m",
-  "labeled_episodes": 0,
-  "missed_families": [],
-  "stage_scorecards": [],
+  "labeled_episodes": 89,
+  "missed_families": [
+    {
+      "family": "WDC:SHORT",
+      "misses": 35
+    },
+    {
+      "family": "SOL:SHORT",
+      "misses": 12
+    },
+    {
+      "family": "ETH:SHORT",
+      "misses": 7
+    }
+  ],
+  "stage_scorecards": [
+    {
+      "correct_passes": 34,
+      "executed_samples": 0,
+      "execution_win_rate": 0.0,
+      "false_negative_rate": 0.5467,
+      "missed_wins": 41,
+      "note": "Not enough decisive counterfactual evidence yet.",
+      "pass_samples": 75,
+      "recommendation": "COLLECT_MORE",
+      "samples": 75,
+      "stage": "first_principles_guard_block"
+    },
+    {
+      "correct_passes": 0,
+      "executed_samples": 0,
+      "execution_win_rate": 0.0,
+      "false_negative_rate": 1.0,
+      "missed_wins": 6,
+      "note": "Not enough decisive counterfactual evidence yet.",
+      "pass_samples": 6,
+      "recommendation": "COLLECT_MORE",
+      "samples": 6,
+      "stage": "guardrails_flat"
+    },
+    {
+      "correct_passes": 0,
+      "executed_samples": 0,
+      "execution_win_rate": 0.0,
+      "false_negative_rate": 1.0,
+      "missed_wins": 5,
+      "note": "Not enough decisive counterfactual evidence yet.",
+      "pass_samples": 5,
+      "recommendation": "COLLECT_MORE",
+      "samples": 5,
+      "stage": "win_rate_context_guard_block"
+    },
+    {
+      "correct_passes": 0,
+      "executed_samples": 0,
+      "execution_win_rate": 0.0,
+      "false_negative_rate": 1.0,
+      "missed_wins": 2,
+      "note": "Not enough decisive counterfactual evidence yet.",
+      "pass_samples": 2,
+      "recommendation": "COLLECT_MORE",
+      "samples": 2,
+      "stage": "data_reliability_block"
+    },
+    {
+      "correct_passes": 1,
+      "executed_samples": 0,
+      "execution_win_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "missed_wins": 0,
+      "note": "Not enough decisive counterfactual evidence yet.",
+      "pass_samples": 1,
+      "recommendation": "COLLECT_MORE",
+      "samples": 1,
+      "stage": "missing_news_confirmation"
+    }
+  ],
   "target_r": 0.25
 }
