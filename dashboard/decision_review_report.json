@@ -1,157 +1,181 @@
 {
   "classifications": {
-    "CORRECT_PASS": 646,
-    "MISSED_WIN": 2038
+    "CORRECT_PASS": 639,
+    "MISSED_WIN": 2452
   },
   "data_dir": "/Users/manvinderarora/Library/Application Support/crypto_trading_agent_runtime",
-  "decision_rows": 7241,
-  "episodes": 7188,
-  "generated_at": 1797236297,
+  "decision_rows": 7592,
+  "episodes": 7539,
+  "generated_at": 1797272065,
   "horizon_minutes": 720,
   "interval": "5m",
-  "labeled_episodes": 2684,
+  "labeled_episodes": 3091,
   "missed_families": [
     {
       "family": "ETH:SHORT",
-      "misses": 292
-    },
-    {
-      "family": "WDC:SHORT",
-      "misses": 262
+      "misses": 324
     },
     {
       "family": "BTC:SHORT",
-      "misses": 233
+      "misses": 301
+    },
+    {
+      "family": "WDC:SHORT",
+      "misses": 241
     },
     {
       "family": "SOL:SHORT",
-      "misses": 210
+      "misses": 218
     },
     {
       "family": "KIOXIA:LONG",
+      "misses": 182
+    },
+    {
+      "family": "BE:LONG",
       "misses": 164
     },
     {
       "family": "NBIS:SHORT",
-      "misses": 141
+      "misses": 143
     },
     {
-      "family": "BE:LONG",
-      "misses": 125
-    },
-    {
-      "family": "NVDA:SHORT",
-      "misses": 83
+      "family": "LITE:SHORT",
+      "misses": 106
     }
   ],
   "stage_scorecards": [
     {
-      "correct_passes": 169,
+      "correct_passes": 145,
       "executed_samples": 0,
       "execution_win_rate": 0.0,
-      "false_negative_rate": 0.7459,
-      "missed_wins": 496,
+      "false_negative_rate": 0.788,
+      "missed_wins": 539,
       "note": "This stage blocked more later winners than losers; do not let it remain an unmeasured hard veto.",
-      "pass_samples": 665,
+      "pass_samples": 684,
       "recommendation": "DEMOTE_TO_SHADOW",
-      "samples": 665,
+      "samples": 684,
       "stage": "first_principles_guard_block"
     },
     {
-      "correct_passes": 75,
+      "correct_passes": 89,
       "executed_samples": 0,
       "execution_win_rate": 0.0,
-      "false_negative_rate": 0.8454,
-      "missed_wins": 410,
+      "false_negative_rate": 0.859,
+      "missed_wins": 542,
       "note": "This stage blocked more later winners than losers; do not let it remain an unmeasured hard veto.",
-      "pass_samples": 485,
+      "pass_samples": 631,
       "recommendation": "DEMOTE_TO_SHADOW",
-      "samples": 485,
+      "samples": 631,
       "stage": "win_rate_context_guard_block"
     },
     {
-      "correct_passes": 117,
+      "correct_passes": 124,
       "executed_samples": 0,
       "execution_win_rate": 0.0,
-      "false_negative_rate": 0.7537,
-      "missed_wins": 358,
+      "false_negative_rate": 0.775,
+      "missed_wins": 427,
       "note": "This stage blocked more later winners than losers; do not let it remain an unmeasured hard veto.",
-      "pass_samples": 475,
+      "pass_samples": 551,
       "recommendation": "DEMOTE_TO_SHADOW",
-      "samples": 475,
+      "samples": 551,
       "stage": "data_reliability_block"
     },
     {
-      "correct_passes": 126,
+      "correct_passes": 78,
       "executed_samples": 0,
       "execution_win_rate": 0.0,
-      "false_negative_rate": 0.6675,
-      "missed_wins": 253,
+      "false_negative_rate": 0.7778,
+      "missed_wins": 273,
       "note": "This stage blocked more later winners than losers; do not let it remain an unmeasured hard veto.",
-      "pass_samples": 379,
+      "pass_samples": 351,
       "recommendation": "DEMOTE_TO_SHADOW",
-      "samples": 379,
+      "samples": 351,
       "stage": "guardrails_flat"
     },
     {
-      "correct_passes": 35,
+      "correct_passes": 58,
       "executed_samples": 0,
       "execution_win_rate": 0.0,
-      "false_negative_rate": 0.8577,
-      "missed_wins": 211,
+      "false_negative_rate": 0.8226,
+      "missed_wins": 269,
       "note": "This stage blocked more later winners than losers; do not let it remain an unmeasured hard veto.",
-      "pass_samples": 246,
+      "pass_samples": 327,
       "recommendation": "DEMOTE_TO_SHADOW",
-      "samples": 246,
+      "samples": 327,
       "stage": "mtf_block"
     },
     {
-      "correct_passes": 91,
+      "correct_passes": 100,
       "executed_samples": 0,
       "execution_win_rate": 0.0,
-      "false_negative_rate": 0.5646,
-      "missed_wins": 118,
-      "note": "Not enough decisive counterfactual evidence yet.",
-      "pass_samples": 209,
-      "recommendation": "COLLECT_MORE",
-      "samples": 209,
+      "false_negative_rate": 0.6226,
+      "missed_wins": 165,
+      "note": "This stage blocked more later winners than losers; do not let it remain an unmeasured hard veto.",
+      "pass_samples": 265,
+      "recommendation": "DEMOTE_TO_SHADOW",
+      "samples": 265,
       "stage": "patient_execution_block"
     },
     {
-      "correct_passes": 20,
+      "correct_passes": 28,
       "executed_samples": 0,
       "execution_win_rate": 0.0,
-      "false_negative_rate": 0.8095,
-      "missed_wins": 85,
+      "false_negative_rate": 0.7544,
+      "missed_wins": 86,
       "note": "This stage blocked more later winners than losers; do not let it remain an unmeasured hard veto.",
-      "pass_samples": 105,
+      "pass_samples": 114,
       "recommendation": "DEMOTE_TO_SHADOW",
-      "samples": 105,
+      "samples": 114,
       "stage": "major_catalyst_watch"
     },
     {
-      "correct_passes": 12,
+      "correct_passes": 13,
       "executed_samples": 0,
       "execution_win_rate": 0.0,
-      "false_negative_rate": 0.8696,
-      "missed_wins": 80,
+      "false_negative_rate": 0.8785,
+      "missed_wins": 94,
       "note": "This stage blocked more later winners than losers; do not let it remain an unmeasured hard veto.",
-      "pass_samples": 92,
+      "pass_samples": 107,
       "recommendation": "DEMOTE_TO_SHADOW",
-      "samples": 92,
+      "samples": 107,
       "stage": "core_long_short_suppressed"
     },
     {
-      "correct_passes": 0,
+      "correct_passes": 1,
       "executed_samples": 0,
       "execution_win_rate": 0.0,
-      "false_negative_rate": 1.0,
+      "false_negative_rate": 0.9565,
       "missed_wins": 22,
       "note": "Not enough decisive counterfactual evidence yet.",
-      "pass_samples": 22,
+      "pass_samples": 23,
       "recommendation": "COLLECT_MORE",
-      "samples": 22,
+      "samples": 23,
       "stage": "observation_only"
+    },
+    {
+      "correct_passes": 1,
+      "executed_samples": 0,
+      "execution_win_rate": 0.0,
+      "false_negative_rate": 0.95,
+      "missed_wins": 19,
+      "note": "Not enough decisive counterfactual evidence yet.",
+      "pass_samples": 20,
+      "recommendation": "COLLECT_MORE",
+      "samples": 20,
+      "stage": "win_rate_guard_block"
+    },
+    {
+      "correct_passes": 1,
+      "executed_samples": 0,
+      "execution_win_rate": 0.0,
+      "false_negative_rate": 0.9091,
+      "missed_wins": 10,
+      "note": "Not enough decisive counterfactual evidence yet.",
+      "pass_samples": 11,
+      "recommendation": "COLLECT_MORE",
+      "samples": 11,
+      "stage": "flat_no_trade"
     },
     {
       "correct_passes": 1,
@@ -175,7 +199,19 @@
       "pass_samples": 1,
       "recommendation": "COLLECT_MORE",
       "samples": 1,
-      "stage": "win_rate_guard_block"
+      "stage": "micro_desk_block"
+    },
+    {
+      "correct_passes": 0,
+      "executed_samples": 0,
+      "execution_win_rate": 0.0,
+      "false_negative_rate": 1.0,
+      "missed_wins": 1,
+      "note": "Not enough decisive counterfactual evidence yet.",
+      "pass_samples": 1,
+      "recommendation": "COLLECT_MORE",
+      "samples": 1,
+      "stage": "portfolio_correlation_block"
     }
   ],
   "target_r": 0.25
