@@ -1,30 +1,38 @@
 {
   "classifications": {
-    "CORRECT_PASS": 8,
-    "MISSED_WIN": 34
+    "CORRECT_PASS": 4,
+    "MISSED_WIN": 52
   },
   "data_dir": "/Users/manvinderarora/Library/Application Support/crypto_trading_agent_runtime",
-  "decision_rows": 2411,
-  "episodes": 2398,
-  "generated_at": 1797358920,
+  "decision_rows": 2674,
+  "episodes": 2661,
+  "generated_at": 1797388147,
   "horizon_minutes": 720,
   "interval": "5m",
-  "labeled_episodes": 42,
+  "labeled_episodes": 56,
   "missed_families": [
     {
-      "family": "CRWV:SHORT",
-      "misses": 13
+      "family": "NRG:SHORT",
+      "misses": 19
     },
     {
       "family": "HYPE:SHORT",
+      "misses": 12
+    },
+    {
+      "family": "CRWV:SHORT",
       "misses": 10
     },
     {
-      "family": "NRG:SHORT",
-      "misses": 5
+      "family": "EQIX:LONG",
+      "misses": 3
     },
     {
       "family": "MON:SHORT",
+      "misses": 3
+    },
+    {
+      "family": "LITE:LONG",
       "misses": 2
     },
     {
@@ -34,36 +42,32 @@
     {
       "family": "APLD:SHORT",
       "misses": 1
-    },
-    {
-      "family": "SOL:SHORT",
-      "misses": 1
     }
   ],
   "stage_scorecards": [
     {
-      "correct_passes": 4,
+      "correct_passes": 0,
       "executed_samples": 0,
       "execution_win_rate": 0.0,
-      "false_negative_rate": 0.75,
-      "missed_wins": 12,
+      "false_negative_rate": 1.0,
+      "missed_wins": 14,
       "note": "Not enough decisive counterfactual evidence yet.",
-      "pass_samples": 16,
+      "pass_samples": 14,
       "recommendation": "COLLECT_MORE",
-      "samples": 16,
-      "stage": "patient_execution_block"
+      "samples": 14,
+      "stage": "mtf_block"
     },
     {
-      "correct_passes": 2,
+      "correct_passes": 0,
       "executed_samples": 0,
       "execution_win_rate": 0.0,
-      "false_negative_rate": 0.8182,
-      "missed_wins": 9,
+      "false_negative_rate": 1.0,
+      "missed_wins": 11,
       "note": "Not enough decisive counterfactual evidence yet.",
       "pass_samples": 11,
       "recommendation": "COLLECT_MORE",
       "samples": 11,
-      "stage": "win_rate_context_guard_block"
+      "stage": "observation_only"
     },
     {
       "correct_passes": 0,
@@ -75,43 +79,55 @@
       "pass_samples": 8,
       "recommendation": "COLLECT_MORE",
       "samples": 8,
-      "stage": "observation_only"
+      "stage": "patient_execution_block"
     },
     {
-      "correct_passes": 1,
+      "correct_passes": 2,
       "executed_samples": 0,
       "execution_win_rate": 0.0,
-      "false_negative_rate": 0.75,
-      "missed_wins": 3,
+      "false_negative_rate": 0.7143,
+      "missed_wins": 5,
       "note": "Not enough decisive counterfactual evidence yet.",
-      "pass_samples": 4,
+      "pass_samples": 7,
       "recommendation": "COLLECT_MORE",
-      "samples": 4,
+      "samples": 7,
       "stage": "data_reliability_block"
+    },
+    {
+      "correct_passes": 2,
+      "executed_samples": 0,
+      "execution_win_rate": 0.0,
+      "false_negative_rate": 0.7143,
+      "missed_wins": 5,
+      "note": "Not enough decisive counterfactual evidence yet.",
+      "pass_samples": 7,
+      "recommendation": "COLLECT_MORE",
+      "samples": 7,
+      "stage": "win_rate_context_guard_block"
     },
     {
       "correct_passes": 0,
       "executed_samples": 0,
       "execution_win_rate": 0.0,
       "false_negative_rate": 1.0,
-      "missed_wins": 2,
+      "missed_wins": 5,
       "note": "Not enough decisive counterfactual evidence yet.",
-      "pass_samples": 2,
+      "pass_samples": 5,
       "recommendation": "COLLECT_MORE",
-      "samples": 2,
+      "samples": 5,
       "stage": "first_principles_guard_block"
     },
     {
-      "correct_passes": 1,
+      "correct_passes": 0,
       "executed_samples": 0,
       "execution_win_rate": 0.0,
-      "false_negative_rate": 0.0,
-      "missed_wins": 0,
+      "false_negative_rate": 1.0,
+      "missed_wins": 4,
       "note": "Not enough decisive counterfactual evidence yet.",
-      "pass_samples": 1,
+      "pass_samples": 4,
       "recommendation": "COLLECT_MORE",
-      "samples": 1,
-      "stage": "mtf_block"
+      "samples": 4,
+      "stage": "major_catalyst_watch"
     }
   ],
   "target_r": 0.25
