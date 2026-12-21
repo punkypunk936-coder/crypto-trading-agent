@@ -1,48 +1,60 @@
 {
   "classifications": {
-    "CORRECT_PASS": 67,
-    "MISSED_WIN": 51
+    "CORRECT_PASS": 101,
+    "MISSED_WIN": 124
   },
   "data_dir": "/Users/manvinderarora/Library/Application Support/crypto_trading_agent_runtime",
-  "decision_rows": 5311,
-  "episodes": 5228,
-  "generated_at": 1797860118,
+  "decision_rows": 6211,
+  "episodes": 6049,
+  "generated_at": 1797881819,
   "horizon_minutes": 720,
   "interval": "5m",
-  "labeled_episodes": 118,
+  "labeled_episodes": 225,
   "missed_families": [
     {
       "family": "META:LONG",
-      "misses": 29
-    },
-    {
-      "family": "CXMT:LONG",
-      "misses": 16
+      "misses": 78
     },
     {
       "family": "DELL:SHORT",
+      "misses": 14
+    },
+    {
+      "family": "CXMT:LONG",
+      "misses": 12
+    },
+    {
+      "family": "AVGO:LONG",
+      "misses": 11
+    },
+    {
+      "family": "ANET:LONG",
       "misses": 4
     },
     {
-      "family": "CRWV:LONG",
-      "misses": 1
+      "family": "HYPE:LONG",
+      "misses": 2
     },
     {
-      "family": "HYPE:LONG",
+      "family": "KIOXIA:LONG",
+      "misses": 2
+    },
+    {
+      "family": "MU:LONG",
       "misses": 1
     }
   ],
   "stage_scorecards": [
     {
-      "correct_passes": 63,
+      "correct_passes": 77,
       "executed_samples": 0,
       "execution_win_rate": 0.0,
-      "false_negative_rate": 0.3077,
-      "missed_wins": 28,
+      "false_negative_rate": 0.4867,
+      "missed_wins": 73,
       "note": "Not enough decisive counterfactual evidence yet.",
-      "pass_samples": 91,
+      "pass_samples": 150,
       "recommendation": "COLLECT_MORE",
-      "samples": 91,
+      "samples": 150,
       "stage": "major_catalyst_watch"
     },
     {
@@ -58,28 +70,76 @@
       "stage": "win_rate_context_guard_block"
     },
     {
-      "correct_passes": 4,
+      "correct_passes": 0,
       "executed_samples": 0,
       "execution_win_rate": 0.0,
-      "false_negative_rate": 0.5,
+      "false_negative_rate": 1.0,
+      "missed_wins": 14,
+      "note": "Not enough decisive counterfactual evidence yet.",
+      "pass_samples": 14,
+      "recommendation": "COLLECT_MORE",
+      "samples": 14,
+      "stage": "mtf_block"
+    },
+    {
+      "correct_passes": 9,
+      "executed_samples": 0,
+      "execution_win_rate": 0.0,
+      "false_negative_rate": 0.3571,
+      "missed_wins": 5,
+      "note": "Not enough decisive counterfactual evidence yet.",
+      "pass_samples": 14,
+      "recommendation": "COLLECT_MORE",
+      "samples": 14,
+      "stage": "patient_execution_block"
+    },
+    {
+      "correct_passes": 7,
+      "executed_samples": 0,
+      "execution_win_rate": 0.0,
+      "false_negative_rate": 0.4615,
+      "missed_wins": 6,
+      "note": "Not enough decisive counterfactual evidence yet.",
+      "pass_samples": 13,
+      "recommendation": "COLLECT_MORE",
+      "samples": 13,
+      "stage": "data_reliability_block"
+    },
+    {
+      "correct_passes": 7,
+      "executed_samples": 0,
+      "execution_win_rate": 0.0,
+      "false_negative_rate": 0.3636,
       "missed_wins": 4,
       "note": "Not enough decisive counterfactual evidence yet.",
-      "pass_samples": 8,
+      "pass_samples": 11,
       "recommendation": "COLLECT_MORE",
-      "samples": 8,
-      "stage": "data_reliability_block"
+      "samples": 11,
+      "stage": "win_rate_guard_block"
     },
     {
       "correct_passes": 0,
       "executed_samples": 0,
       "execution_win_rate": 0.0,
       "false_negative_rate": 1.0,
-      "missed_wins": 3,
+      "missed_wins": 4,
       "note": "Not enough decisive counterfactual evidence yet.",
-      "pass_samples": 3,
+      "pass_samples": 4,
       "recommendation": "COLLECT_MORE",
-      "samples": 3,
-      "stage": "mtf_block"
+      "samples": 4,
+      "stage": "observation_only"
+    },
+    {
+      "correct_passes": 0,
+      "executed_samples": 0,
+      "execution_win_rate": 0.0,
+      "false_negative_rate": 1.0,
+      "missed_wins": 2,
+      "note": "Not enough decisive counterfactual evidence yet.",
+      "pass_samples": 2,
+      "recommendation": "COLLECT_MORE",
+      "samples": 2,
+      "stage": "guardrails_flat"
     },
     {
       "correct_passes": 0,
@@ -91,7 +151,19 @@
       "pass_samples": 1,
       "recommendation": "COLLECT_MORE",
       "samples": 1,
-      "stage": "guardrails_flat"
+      "stage": "first_principles_guard_block"
+    },
+    {
+      "correct_passes": 1,
+      "executed_samples": 0,
+      "execution_win_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "missed_wins": 0,
+      "note": "Not enough decisive counterfactual evidence yet.",
+      "pass_samples": 1,
+      "recommendation": "COLLECT_MORE",
+      "samples": 1,
+      "stage": "proactive_starter_micro_desk_block"
     }
   ],
   "target_r": 0.25
