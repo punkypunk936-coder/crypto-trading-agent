@@ -1,27 +1,61 @@
 {
   "classifications": {
-    "CORRECT_PASS": 3
+    "CORRECT_PASS": 27,
+    "MISSED_WIN": 25
   },
   "data_dir": "/Users/manvinderarora/Library/Application Support/crypto_trading_agent_runtime",
-  "decision_rows": 204,
-  "episodes": 199,
-  "generated_at": 1797990685,
+  "decision_rows": 1167,
+  "episodes": 1152,
+  "generated_at": 1798012295,
   "horizon_minutes": 720,
   "interval": "5m",
-  "labeled_episodes": 3,
-  "missed_families": [],
+  "labeled_episodes": 52,
+  "missed_families": [
+    {
+      "family": "GEV:LONG",
+      "misses": 20
+    },
+    {
+      "family": "AVGO:LONG",
+      "misses": 5
+    }
+  ],
   "stage_scorecards": [
     {
-      "correct_passes": 3,
+      "correct_passes": 26,
       "executed_samples": 0,
       "execution_win_rate": 0.0,
-      "false_negative_rate": 0.0,
-      "missed_wins": 0,
+      "false_negative_rate": 0.4583,
+      "missed_wins": 22,
       "note": "Not enough decisive counterfactual evidence yet.",
-      "pass_samples": 3,
+      "pass_samples": 48,
       "recommendation": "COLLECT_MORE",
-      "samples": 3,
+      "samples": 48,
       "stage": "win_rate_context_guard_block"
+    },
+    {
+      "correct_passes": 0,
+      "executed_samples": 0,
+      "execution_win_rate": 0.0,
+      "false_negative_rate": 1.0,
+      "missed_wins": 2,
+      "note": "Not enough decisive counterfactual evidence yet.",
+      "pass_samples": 2,
+      "recommendation": "COLLECT_MORE",
+      "samples": 2,
+      "stage": "patient_execution_block"
+    },
+    {
+      "correct_passes": 1,
+      "executed_samples": 0,
+      "execution_win_rate": 0.0,
+      "false_negative_rate": 0.5,
+      "missed_wins": 1,
+      "note": "Not enough decisive counterfactual evidence yet.",
+      "pass_samples": 2,
+      "recommendation": "COLLECT_MORE",
+      "samples": 2,
+      "stage": "data_reliability_block"
     }
   ],
   "target_r": 0.25
