@@ -1,23 +1,27 @@
 {
   "classifications": {
-    "CORRECT_PASS": 56,
-    "MISSED_WIN": 157
+    "CORRECT_PASS": 58,
+    "MISSED_WIN": 199
   },
   "data_dir": "/Users/manvinderarora/Library/Application Support/crypto_trading_agent_runtime",
-  "decision_rows": 2246,
-  "episodes": 2202,
-  "generated_at": 1798077433,
+  "decision_rows": 3010,
+  "episodes": 2946,
+  "generated_at": 1798099192,
   "horizon_minutes": 720,
   "interval": "5m",
-  "labeled_episodes": 213,
+  "labeled_episodes": 257,
   "missed_families": [
     {
       "family": "AVGO:LONG",
-      "misses": 134
+      "misses": 174
     },
     {
       "family": "GEV:LONG",
-      "misses": 20
+      "misses": 19
+    },
+    {
+      "family": "MU:LONG",
+      "misses": 3
     },
     {
       "family": "SP500:LONG",
@@ -26,27 +30,27 @@
   ],
   "stage_scorecards": [
     {
-      "correct_passes": 35,
+      "correct_passes": 36,
       "executed_samples": 0,
       "execution_win_rate": 0.0,
-      "false_negative_rate": 0.6667,
-      "missed_wins": 70,
+      "false_negative_rate": 0.7188,
+      "missed_wins": 92,
       "note": "This stage blocked more later winners than losers; do not let it remain an unmeasured hard veto.",
-      "pass_samples": 105,
+      "pass_samples": 128,
       "recommendation": "DEMOTE_TO_SHADOW",
-      "samples": 105,
+      "samples": 128,
       "stage": "win_rate_context_guard_block"
     },
     {
-      "correct_passes": 10,
+      "correct_passes": 11,
       "executed_samples": 0,
       "execution_win_rate": 0.0,
-      "false_negative_rate": 0.7917,
-      "missed_wins": 38,
+      "false_negative_rate": 0.807,
+      "missed_wins": 46,
       "note": "This stage blocked more later winners than losers; do not let it remain an unmeasured hard veto.",
-      "pass_samples": 48,
+      "pass_samples": 57,
       "recommendation": "DEMOTE_TO_SHADOW",
-      "samples": 48,
+      "samples": 57,
       "stage": "patient_execution_block"
     },
     {
@@ -54,23 +58,23 @@
       "executed_samples": 0,
       "execution_win_rate": 0.0,
       "false_negative_rate": 1.0,
-      "missed_wins": 25,
+      "missed_wins": 28,
       "note": "This stage blocked more later winners than losers; do not let it remain an unmeasured hard veto.",
-      "pass_samples": 25,
+      "pass_samples": 28,
       "recommendation": "DEMOTE_TO_SHADOW",
-      "samples": 25,
+      "samples": 28,
       "stage": "win_rate_guard_block"
     },
     {
       "correct_passes": 11,
       "executed_samples": 0,
       "execution_win_rate": 0.0,
-      "false_negative_rate": 0.3529,
-      "missed_wins": 6,
+      "false_negative_rate": 0.4762,
+      "missed_wins": 10,
       "note": "Not enough decisive counterfactual evidence yet.",
-      "pass_samples": 17,
+      "pass_samples": 21,
       "recommendation": "COLLECT_MORE",
-      "samples": 17,
+      "samples": 21,
       "stage": "data_reliability_block"
     },
     {
@@ -90,12 +94,36 @@
       "executed_samples": 0,
       "execution_win_rate": 0.0,
       "false_negative_rate": 1.0,
-      "missed_wins": 6,
+      "missed_wins": 7,
       "note": "Not enough decisive counterfactual evidence yet.",
-      "pass_samples": 6,
+      "pass_samples": 7,
       "recommendation": "COLLECT_MORE",
-      "samples": 6,
+      "samples": 7,
       "stage": "flat_no_trade"
+    },
+    {
+      "correct_passes": 0,
+      "executed_samples": 0,
+      "execution_win_rate": 0.0,
+      "false_negative_rate": 1.0,
+      "missed_wins": 3,
+      "note": "Not enough decisive counterfactual evidence yet.",
+      "pass_samples": 3,
+      "recommendation": "COLLECT_MORE",
+      "samples": 3,
+      "stage": "major_catalyst_watch"
+    },
+    {
+      "correct_passes": 0,
+      "executed_samples": 0,
+      "execution_win_rate": 0.0,
+      "false_negative_rate": 1.0,
+      "missed_wins": 1,
+      "note": "Not enough decisive counterfactual evidence yet.",
+      "pass_samples": 1,
+      "recommendation": "COLLECT_MORE",
+      "samples": 1,
+      "stage": "first_principles_guard_block"
     }
   ],
   "target_r": 0.25
