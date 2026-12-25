@@ -1,6 +1,6 @@
 {
-  "updated_at": 1798236666,
-  "last_cycle": "2026-12-26 03:41:03",
+  "updated_at": 1798236885,
+  "last_cycle": "2026-12-26 03:44:42",
   "count": 217,
   "tradable_count": 89,
   "summary": {
@@ -10,14 +10,14 @@
       "BNB",
       "AMD",
       "AMZN",
-      "CBRS",
       "HIMS",
-      "MU"
+      "MU",
+      "BTC"
     ],
     "coin_count": 34,
     "equity_count": 183,
     "llm_enabled": true,
-    "missed_win_count": 331
+    "missed_win_count": 365
   },
   "assets": {
     "AAOI": {
@@ -500,7 +500,7 @@
         "current_read": "No clean edge right now.",
         "next_unblock": "Wait for structure and execution quality to align.",
         "invalidation": "No clear invalidation level recorded yet.",
-        "playbook": "Range the edges only; wait for reclaim/breakdown confirmation before pressing.",
+        "playbook": "Wait for cleaner session structure, catalyst alignment, and cleaner fills.",
         "narrative": "No special narrative risk flagged.",
         "analog": "No strong analog edge recorded yet.",
         "recent_lesson": "No symbol-specific lesson recorded yet.",
@@ -837,14 +837,14 @@
       "asset_bucket": "equity",
       "tradable": true,
       "execution_mode": "tradable",
-      "asset_state": "ARMED",
+      "asset_state": "DATA_QUALITY_HOLD",
       "bias": "BULLISH",
       "action": "FLAT",
-      "confidence": "HIGH",
-      "score": 50.0,
-      "expectancy_probability": 0.8251,
-      "expectancy_expected_r": 1.38,
-      "live_price": 396.93,
+      "confidence": "LOW",
+      "score": 43.9,
+      "expectancy_probability": 0.5,
+      "expectancy_expected_r": 0.0,
+      "live_price": 396.87,
       "levels": {
         "support": 390.0,
         "resistance": 400.0,
@@ -852,18 +852,31 @@
         "short_trigger": 390.0
       },
       "dossier": {
-        "current_read": "win-rate recovery blocks LONG: needs fundamentals, attention, and flow to line up",
-        "next_unblock": "historical analogs oppose this setup (5 close matches)",
+        "current_read": "Thesis low: Raw score remained inside the no-trade zone",
+        "next_unblock": "live venue price is stale",
         "invalidation": "Lose 390.00",
         "playbook": "Buy pullbacks into support/demand; press harder after reclaim closes confirm.",
         "narrative": "Narrative flow is neutral",
-        "analog": "5 analogs \u2022 win 60% \u2022 avg pnl -0.04% \u2022 avg R -0.09 \u2022 reliability 0.81",
+        "analog": "no directional analog lookup for flat setup",
         "recent_lesson": "No symbol-specific lesson recorded yet.",
         "recent_trade_logic": ""
       },
       "missed_move_context": {
-        "miss_count": 212,
-        "latest": {},
+        "miss_count": 227,
+        "latest": {
+          "action": "LONG",
+          "breakout": "confirmed_bullish_breakout",
+          "coin": "AVGO",
+          "interaction": "at_support",
+          "probability": 0.7171,
+          "recorded_at": "2026-12-24 23:45:38",
+          "regime": "absorption",
+          "risk_reward_ratio": 2.32,
+          "score": 85.06,
+          "stage": "win_rate_context_guard_block",
+          "summary": "win-rate recovery blocks LONG: needs fundamentals, attention, and flow to line up",
+          "ts": 1798136138.866754
+        },
         "daily_top_mover_replay": {}
       },
       "playbook_distiller": {},
@@ -989,14 +1002,14 @@
       "asset_bucket": "equity",
       "tradable": true,
       "execution_mode": "tradable",
-      "asset_state": "ARMED",
+      "asset_state": "DATA_QUALITY_HOLD",
       "bias": "NEUTRAL",
       "action": "FLAT",
       "confidence": "HIGH",
-      "score": 32.2,
-      "expectancy_probability": 0.66,
-      "expectancy_expected_r": 0.586,
-      "live_price": 211.9,
+      "score": 34.4,
+      "expectancy_probability": 0.7135,
+      "expectancy_expected_r": 0.637,
+      "live_price": 211.94,
       "levels": {
         "support": 205.0,
         "resistance": 215.0,
@@ -1004,8 +1017,8 @@
         "short_trigger": 205.0
       },
       "dossier": {
-        "current_read": "win-rate recovery blocks LONG: needs fundamentals, attention, and flow to line up",
-        "next_unblock": "historical analogs oppose this setup (5 close matches)",
+        "current_read": "live venue price is stale",
+        "next_unblock": "live venue price is stale",
         "invalidation": "No clear invalidation level recorded yet.",
         "playbook": "Range the edges only; wait for reclaim/breakdown confirmation before pressing.",
         "narrative": "Narrative flow is neutral",
@@ -1016,20 +1029,7 @@
       "missed_move_context": {
         "miss_count": 0,
         "latest": {},
-        "daily_top_mover_replay": {
-          "blocked_at": "2026-12-25 16:15:55",
-          "blocked_stage": "data_reliability_block",
-          "coin": "BE",
-          "conviction_entry_event": false,
-          "direction": "SHORT",
-          "event_budget_summary": "",
-          "move_pct": -2.497,
-          "news_catalyst_score": 0.0,
-          "news_event_score": 0.0,
-          "probability": 0.8324,
-          "score": 96.0,
-          "summary": "live venue price is stale"
-        }
+        "daily_top_mover_replay": {}
       },
       "playbook_distiller": {},
       "llm_referee": {}
@@ -1234,10 +1234,10 @@
       "bias": "NEUTRAL",
       "action": "SHORT",
       "confidence": "MEDIUM",
-      "score": 40.7,
-      "expectancy_probability": 0.5626,
-      "expectancy_expected_r": 0.929,
-      "live_price": 50110.5,
+      "score": 32.3,
+      "expectancy_probability": 0.6488,
+      "expectancy_expected_r": 0.99,
+      "live_price": 50064.5,
       "levels": {
         "support": 49500.0,
         "resistance": 50500.0,
@@ -1250,14 +1250,27 @@
         "invalidation": "lose 71,500",
         "playbook": "Range the edges only; wait for reclaim/breakdown confirmation before pressing.",
         "narrative": "Narrative flow is neutral",
-        "analog": "5 analogs \u2022 win 40% \u2022 avg pnl -0.35% \u2022 avg R -0.34 \u2022 reliability 0.82",
+        "analog": "5 analogs \u2022 win 40% \u2022 avg pnl -0.35% \u2022 avg R -0.34 \u2022 reliability 0.83",
         "recent_lesson": "Only re-take this pattern when the market map, structure, and order-flow line up more cleanly.",
         "recent_trade_logic": "Long wait: chart is moving, but the driver is not strong yet. \u2022 auto neutral map; price is sitting in mapped demand; price is sitting in mapped supply; price is pressing mapped resistance \u2022 levels: at support"
       },
       "missed_move_context": {
         "miss_count": 0,
         "latest": {},
-        "daily_top_mover_replay": {}
+        "daily_top_mover_replay": {
+          "blocked_at": "2026-12-26 03:33:01",
+          "blocked_stage": "data_reliability_block",
+          "coin": "BTC",
+          "conviction_entry_event": false,
+          "direction": "LONG",
+          "event_budget_summary": "",
+          "move_pct": 2.904,
+          "news_catalyst_score": 0.0,
+          "news_event_score": 0.0,
+          "probability": 0.8602,
+          "score": 96.57,
+          "summary": "live venue price is stale"
+        }
       },
       "playbook_distiller": {},
       "llm_referee": {
@@ -1400,14 +1413,14 @@
       "asset_bucket": "equity",
       "tradable": true,
       "execution_mode": "tradable",
-      "asset_state": "EARLY_CONVICTION",
+      "asset_state": "DATA_QUALITY_HOLD",
       "bias": "NEUTRAL",
-      "action": "LONG",
+      "action": "FLAT",
       "confidence": "HIGH",
-      "score": 78.2,
-      "expectancy_probability": 0.95,
-      "expectancy_expected_r": 1.595,
-      "live_price": 129.555,
+      "score": 75.2,
+      "expectancy_probability": 0.9216,
+      "expectancy_expected_r": 1.466,
+      "live_price": 129.57,
       "levels": {
         "support": 124.9,
         "resistance": 131.21,
@@ -1415,32 +1428,19 @@
         "short_trigger": 124.9
       },
       "dossier": {
-        "current_read": "Thesis medium: Scalp long: breakdown/breakout is confirmed, recent candles confirm, newsflow backs the scalp.",
-        "next_unblock": "Pre-event starter long allowed: catalyst 5.28, news 61, p 95%, score 78.2 vs 65 trigger. Begin 44% size before full confirmation. Thesis: platform anchor + partner attached + capital commitment + capacity lock-in + options implied move + analyst revision.",
-        "invalidation": "Lose 124.90",
+        "current_read": "live venue price is stale",
+        "next_unblock": "live venue price is stale",
+        "invalidation": "No clear invalidation level recorded yet.",
         "playbook": "Range the edges only; wait for reclaim/breakdown confirmation before pressing.",
         "narrative": "headline flow is leaning bullish; catalyst checklist aligned: platform anchor + partner attached + capital commitment + capacity lock-in + options implied move + analyst revision",
-        "analog": "5 analogs \u2022 win 60% \u2022 avg pnl +0.00% \u2022 avg R +0.03 \u2022 reliability 0.83",
+        "analog": "5 analogs \u2022 win 41% \u2022 avg pnl -0.07% \u2022 avg R -0.15 \u2022 reliability 0.82",
         "recent_lesson": "This setup paid. Keep favoring trades where structure, levels, and invalidation stay this coherent.",
         "recent_trade_logic": "Thesis medium: Pre-event starter long allowed: catalyst 6.10, news 61, p 95%, score 48.2 vs 65 trigger. Begin 44% size before full confirmation. Thesis: platform anchor + capacity lock-in + pre-IPO listing + IPO event + SEC filing flow + options implied move. | Expectancy: Pre-event starter long allowed: catalyst 6.10, news 61, p 95%, score 48.2 vs 65 trigger. Begin 44% size before full confirmation. Thesis: platform anchor + capacity lock-in + pre-IPO listing + IPO event + SEC filing flow + options implied move. | Structure: RANGING | Regime: TREND | Fib: Near swing high (fib 78.6\u2013100%) | RSI 64 | MACD bearish | F&G: Extreme Fear (25) | High vol (x2.5) | ATR extreme | News: 61/100 (EXTREME) | Catalyst: platform anchor + capacity lock-in + pre-IPO listing + IPO event + SEC filing flow + options implied move | Candles: Morning Star | Levels: At Resistance | Breakout: Persistent Bullish Breakout | Book imbalance -0.50 | Map: auto bullish map; daily breakdown was confirmed, but live price bounced back above breakdown; price is sitting in mapped demand; price is sitting in mapped supply | Narrative: headline flow is leaning bullish; catalyst checklist aligned: platform anchor + capacity lock-in + pre-IPO listing + IPO event + SEC filing flow + options implied move \u2022 Pre-event starter long allowed: catalyst 6.10, news 61, p 95%, score 48.2 vs 65 trigger. Begin 44% size before full confirmation. Thesis: platform anchor + capacity lock-in + pre-IPO listing + IPO event + SEC filing flow + options implied move. \u2022 auto bullish map; daily breakdown was confirmed, but live price bounced back above breakdown; price is sitting in mapped demand; price is sitting in mapped supply"
       },
       "missed_move_context": {
         "miss_count": 0,
         "latest": {},
-        "daily_top_mover_replay": {
-          "blocked_at": "2026-12-25 20:24:51",
-          "blocked_stage": "patient_execution_block",
-          "coin": "CBRS",
-          "conviction_entry_event": false,
-          "direction": "SHORT",
-          "event_budget_summary": "",
-          "move_pct": -3.614,
-          "news_catalyst_score": 5.28,
-          "news_event_score": 5.28,
-          "probability": 0.8687,
-          "score": 98.33,
-          "summary": "Thesis medium: Scalp short: recent candles confirm, book pressure is short, daily map permits the short."
-        }
+        "daily_top_mover_replay": {}
       },
       "playbook_distiller": {},
       "llm_referee": {}
@@ -1920,27 +1920,27 @@
       "asset_bucket": "equity",
       "tradable": true,
       "execution_mode": "tradable",
-      "asset_state": "MAJOR_CATALYST_WATCH",
+      "asset_state": "DATA_QUALITY_HOLD",
       "bias": "NEUTRAL",
       "action": "FLAT",
       "confidence": "MEDIUM",
-      "score": 33.1,
-      "expectancy_probability": 0.9162,
-      "expectancy_expected_r": 2.463,
-      "live_price": 56.519,
+      "score": 30.9,
+      "expectancy_probability": 0.8287,
+      "expectancy_expected_r": 0.492,
+      "live_price": 56.507,
       "levels": {
-        "support": 56.0,
-        "resistance": 56.883,
-        "long_trigger": 56.883,
-        "short_trigger": 56.0
+        "support": 55.0,
+        "resistance": 56.9415,
+        "long_trigger": 56.9415,
+        "short_trigger": 55.0
       },
       "dossier": {
-        "current_read": "embargoed after 6 LONG trades with 17% win rate",
-        "next_unblock": "Major catalyst watch: reclaim above 56.88 on a clean hold before buying.",
+        "current_read": "Thesis low: higher structure is still a downtrend",
+        "next_unblock": "live venue price is stale",
         "invalidation": "No clear invalidation level recorded yet.",
         "playbook": "Range the edges only; wait for reclaim/breakdown confirmation before pressing.",
         "narrative": "headline flow is leaning bullish; catalyst checklist aligned: platform anchor + capital commitment + capacity lock-in + SEC filing flow + options implied move + analyst revision",
-        "analog": "5 analogs \u2022 win 40% \u2022 avg pnl -0.07% \u2022 avg R -0.15 \u2022 reliability 0.85",
+        "analog": "5 analogs \u2022 win 40% \u2022 avg pnl -0.33% \u2022 avg R -0.28 \u2022 reliability 0.79",
         "recent_lesson": "Only re-take this pattern when the market map, structure, and order-flow line up more cleanly.",
         "recent_trade_logic": "Thesis medium: Scalp short: breakdown/breakout is confirmed, structure flipped down, countertrend scalp only. | Expectancy: estimated win probability 75%; expected value +1.30R; uncertainty 31% | Bearish CHoCH: uptrend broken, HL violated at 73.99 | Regime: BREAKOUT | Fib: Bearish fib zone (61.8\u201378.6%) \u2190 at 78.6% (golden ratio resistance) | RSI 40 | MACD bearish | F&G: Fear (28) | Crypto mode: RISK_ON / BULLISH | High vol (x2.5) | News: 61/100 (EXTREME) | Catalyst: platform anchor + partner attached + capacity lock-in + options implied move + analyst revision + analyst conviction | Candles: Evening Star | Levels: At Support | Breakout: Persistent Bearish Breakdown | Book imbalance +0.38 | Map: auto bearish map; daily reclaim was confirmed, but live price slipped back below reclaim; price is sitting in mapped demand; price is sitting in mapped supply | Narrative: headline flow is leaning bullish; catalyst checklist aligned: platform anchor + partner attached + capacity lock-in + options implied move + analyst revision + analyst conviction \u2022 Scalp short: breakdown/breakout is confirmed, structure flipped down, countertrend scalp only. \u2022 auto bearish map; daily reclaim was confirmed, but live price slipped back below reclaim; price is sitting in mapped demand; price is sitting in mapped supply"
       },
@@ -1948,17 +1948,17 @@
         "miss_count": 0,
         "latest": {},
         "daily_top_mover_replay": {
-          "blocked_at": "2026-12-25 20:08:50",
+          "blocked_at": "2026-12-26 03:32:52",
           "blocked_stage": "data_reliability_block",
           "coin": "CRWV",
           "conviction_entry_event": false,
           "direction": "SHORT",
           "event_budget_summary": "",
-          "move_pct": -2.591,
+          "move_pct": -0.411,
           "news_catalyst_score": 6.71,
           "news_event_score": 6.71,
-          "probability": 0.6933,
-          "score": 68.34,
+          "probability": 0.7739,
+          "score": 88.12,
           "summary": "live venue price is stale"
         }
       },
@@ -2085,13 +2085,13 @@
       "asset_bucket": "equity",
       "tradable": true,
       "execution_mode": "tradable",
-      "asset_state": "ARMED",
+      "asset_state": "DATA_QUALITY_HOLD",
       "bias": "NEUTRAL",
       "action": "FLAT",
       "confidence": "HIGH",
-      "score": 53.9,
-      "expectancy_probability": 0.8338,
-      "expectancy_expected_r": 1.73,
+      "score": 56.0,
+      "expectancy_probability": 0.8375,
+      "expectancy_expected_r": 1.742,
       "live_price": 367.09,
       "levels": {
         "support": 360.0,
@@ -2100,8 +2100,8 @@
         "short_trigger": 360.0
       },
       "dossier": {
-        "current_read": "win-rate recovery blocks LONG: needs fundamentals, attention, and flow to line up",
-        "next_unblock": "historical analogs oppose this setup (5 close matches)",
+        "current_read": "live venue price is stale",
+        "next_unblock": "live venue price is stale",
         "invalidation": "No clear invalidation level recorded yet.",
         "playbook": "Range the edges only; wait for reclaim/breakdown confirmation before pressing.",
         "narrative": "Narrative flow is neutral",
@@ -2110,22 +2110,9 @@
         "recent_trade_logic": ""
       },
       "missed_move_context": {
-        "miss_count": 0,
+        "miss_count": 2,
         "latest": {},
-        "daily_top_mover_replay": {
-          "blocked_at": "2026-12-25 05:40:09",
-          "blocked_stage": "mtf_block",
-          "coin": "DELL",
-          "conviction_entry_event": false,
-          "direction": "SHORT",
-          "event_budget_summary": "",
-          "move_pct": -1.464,
-          "news_catalyst_score": 0.0,
-          "news_event_score": 0.0,
-          "probability": 0.7325,
-          "score": 98.42,
-          "summary": "Thesis medium: Scalp short: breakdown/breakout is confirmed, countertrend scalp only, book pressure is short."
-        }
+        "daily_top_mover_replay": {}
       },
       "playbook_distiller": {},
       "llm_referee": {}
@@ -2484,8 +2471,8 @@
       "confidence": "LOW",
       "score": 34.5,
       "expectancy_probability": 0.6303,
-      "expectancy_expected_r": 0.348,
-      "live_price": 1599.75,
+      "expectancy_expected_r": 0.313,
+      "live_price": 1599.05,
       "levels": {
         "support": 1575.0,
         "resistance": 1603.2,
@@ -2505,7 +2492,20 @@
       "missed_move_context": {
         "miss_count": 0,
         "latest": {},
-        "daily_top_mover_replay": {}
+        "daily_top_mover_replay": {
+          "blocked_at": "2026-12-26 03:33:03",
+          "blocked_stage": "data_reliability_block",
+          "coin": "ETH",
+          "conviction_entry_event": false,
+          "direction": "LONG",
+          "event_budget_summary": "",
+          "move_pct": 2.303,
+          "news_catalyst_score": 0.0,
+          "news_event_score": 0.0,
+          "probability": 0.7723,
+          "score": 94.01,
+          "summary": "live venue price is stale"
+        }
       },
       "playbook_distiller": {},
       "llm_referee": {}
@@ -2807,7 +2807,7 @@
         "recent_trade_logic": ""
       },
       "missed_move_context": {
-        "miss_count": 21,
+        "miss_count": 19,
         "latest": {},
         "daily_top_mover_replay": {}
       },
@@ -3407,9 +3407,9 @@
       "bias": "BULLISH",
       "action": "FLAT",
       "confidence": "MEDIUM",
-      "score": 48.3,
-      "expectancy_probability": 0.7337,
-      "expectancy_expected_r": 2.04,
+      "score": 48.5,
+      "expectancy_probability": 0.7339,
+      "expectancy_expected_r": 2.041,
       "live_price": 284.45,
       "levels": {
         "support": 280.0,
@@ -3863,10 +3863,10 @@
       "bias": "BEARISH",
       "action": "LONG",
       "confidence": "HIGH",
-      "score": 36.4,
-      "expectancy_probability": 0.6885,
-      "expectancy_expected_r": 0.92,
-      "live_price": 53.955,
+      "score": 38.6,
+      "expectancy_probability": 0.7686,
+      "expectancy_expected_r": 1.85,
+      "live_price": 53.918,
       "levels": {
         "support": 53.847,
         "resistance": 55.0,
@@ -3879,14 +3879,27 @@
         "invalidation": "Lose 53.85",
         "playbook": "Sell rallies into supply/resistance; press harder after breakdown closes confirm.",
         "narrative": "Narrative flow is neutral",
-        "analog": "5 analogs \u2022 win 19% \u2022 avg pnl -0.38% \u2022 avg R -0.55 \u2022 reliability 0.79",
+        "analog": "5 analogs \u2022 win 20% \u2022 avg pnl -0.56% \u2022 avg R -1.04 \u2022 reliability 0.81",
         "recent_lesson": "Avoid shorting straight into defended support and demand.",
         "recent_trade_logic": "Bearish trigger hit: live $314.85 crossed $315.00. \u2022 Bearish trigger hit: live $314.85 vs trigger $315.00. \u2022 auto bearish map; daily reclaim was confirmed, but live price slipped back below reclaim; price is sitting in mapped demand; price is sitting in mapped supply"
       },
       "missed_move_context": {
         "miss_count": 0,
         "latest": {},
-        "daily_top_mover_replay": {}
+        "daily_top_mover_replay": {
+          "blocked_at": "2026-12-25 23:22:55",
+          "blocked_stage": "first_principles_guard_block",
+          "coin": "KIOXIA",
+          "conviction_entry_event": false,
+          "direction": "SHORT",
+          "event_budget_summary": "",
+          "move_pct": -1.569,
+          "news_catalyst_score": 1.0,
+          "news_event_score": 0.0,
+          "probability": 0.7734,
+          "score": 87.16,
+          "summary": "first-principles guard: marginal SHORT needs stronger fundamentals/attention; Avoid SHORT: 45% WR, $-72.20."
+        }
       },
       "playbook_distiller": {},
       "llm_referee": {}
@@ -4201,14 +4214,14 @@
       "asset_bucket": "equity",
       "tradable": true,
       "execution_mode": "tradable",
-      "asset_state": "MAJOR_CATALYST_WATCH",
+      "asset_state": "DATA_QUALITY_HOLD",
       "bias": "NEUTRAL",
       "action": "FLAT",
       "confidence": "HIGH",
-      "score": 43.4,
-      "expectancy_probability": 0.795,
-      "expectancy_expected_r": 2.136,
-      "live_price": 625.65,
+      "score": 45.0,
+      "expectancy_probability": 0.8726,
+      "expectancy_expected_r": 3.158,
+      "live_price": 625.44,
       "levels": {
         "support": 623.790983,
         "resistance": 630.0,
@@ -4216,12 +4229,12 @@
         "short_trigger": 623.790983
       },
       "dossier": {
-        "current_read": "embargoed after 4 LONG trades with 0% win rate",
-        "next_unblock": "Major catalyst watch: hold back above 630.00 and keep the reclaim to unlock the long.",
+        "current_read": "live venue price is stale",
+        "next_unblock": "live venue price is stale",
         "invalidation": "No clear invalidation level recorded yet.",
         "playbook": "Range the edges only; wait for reclaim/breakdown confirmation before pressing.",
         "narrative": "Narrative flow is neutral",
-        "analog": "5 analogs \u2022 win 20% \u2022 avg pnl -0.19% \u2022 avg R +0.66 \u2022 reliability 0.81",
+        "analog": "5 analogs \u2022 win 0% \u2022 avg pnl -0.70% \u2022 avg R -0.51 \u2022 reliability 0.78",
         "recent_lesson": "Avoid shorting straight into defended support and demand.",
         "recent_trade_logic": "Thesis medium: Scalp short: breakdown/breakout is confirmed, structure flipped down, recent candles confirm. | Expectancy: estimated win probability 84%; expected value +1.88R; uncertainty 28% | Bearish BOS: broke below swing low 693.92 | Regime: ABSORPTION | Fib: Near swing low (fib 0\u201323.6%) | RSI oversold (28) | MACD bearish | F&G: Fear (27) | Crypto mode: DRAWDOWN / BEARISH | High vol (x1.6) | ATR high | News: 54/100 (EXTREME) | Catalyst: capacity lock-in + options implied move + analyst revision + analyst conviction | Candles: Spinning Top | Levels: At Support | Breakout: Persistent Bearish Breakdown | Book imbalance -0.80 | Map: auto bearish map; daily reclaim was confirmed, but live price slipped back below reclaim; price is sitting in mapped demand; price is sitting in mapped supply | Narrative: Narrative flow is neutral \u2022 Momentum expansion short: bigger-picture trend is active; do not chase far above trigger. \u2022 auto bearish map; daily reclaim was confirmed, but live price slipped back below reclaim; price is sitting in mapped demand; price is sitting in mapped supply"
       },
@@ -4229,18 +4242,18 @@
         "miss_count": 0,
         "latest": {},
         "daily_top_mover_replay": {
-          "blocked_at": "2026-12-25 19:57:45",
+          "blocked_at": "2026-12-25 22:47:31",
           "blocked_stage": "patient_execution_block",
           "coin": "LITE",
           "conviction_entry_event": false,
           "direction": "SHORT",
           "event_budget_summary": "",
-          "move_pct": -2.853,
+          "move_pct": -0.777,
           "news_catalyst_score": 3.25,
           "news_event_score": 3.25,
-          "probability": 0.7478,
-          "score": 93.61,
-          "summary": "Thesis medium: Scalp short: recent candles confirm, daily map permits the short, score is close enough for a tactical short."
+          "probability": 0.6811,
+          "score": 66.6,
+          "summary": "Thesis medium: Scalp short: book pressure is short, daily map permits the short, score is close enough for a tactical short."
         }
       },
       "playbook_distiller": {},
@@ -4484,10 +4497,10 @@
       "bias": "BULLISH",
       "action": "FLAT",
       "confidence": "HIGH",
-      "score": 55.2,
+      "score": 56.4,
       "expectancy_probability": 0.89,
-      "expectancy_expected_r": 1.349,
-      "live_price": 733.02,
+      "expectancy_expected_r": 3.297,
+      "live_price": 732.81,
       "levels": {
         "support": 730.0,
         "resistance": 740.0,
@@ -4496,11 +4509,11 @@
       },
       "dossier": {
         "current_read": "embargoed after 8 LONG trades with 25% win rate",
-        "next_unblock": "Major catalyst watch: reclaim above 740.00 on a clean hold before buying.",
+        "next_unblock": "Major catalyst watch: breakout pressure is live, but it still needs a defended reclaim above 740.00.",
         "invalidation": "Lose 730.00",
         "playbook": "Buy pullbacks into support/demand; press harder after reclaim closes confirm.",
         "narrative": "headline flow is leaning bullish; catalyst checklist aligned: platform anchor + demand commitment + SEC filing flow + options implied move + analyst revision + analyst conviction",
-        "analog": "5 analogs \u2022 win 0% \u2022 avg pnl -0.32% \u2022 avg R -0.85 \u2022 reliability 0.87",
+        "analog": "5 analogs \u2022 win 19% \u2022 avg pnl -0.32% \u2022 avg R -0.84 \u2022 reliability 0.85",
         "recent_lesson": "Only re-take this pattern when the market map, structure, and order-flow line up more cleanly.",
         "recent_trade_logic": "Bullish trigger hit: live $661.77 crossed $660.00. \u2022 Bullish trigger hit: live $661.77 vs trigger $660.00. \u2022 auto bullish map; daily reclaim is holding; price is sitting in mapped supply; price is pressing mapped resistance"
       },
@@ -4620,7 +4633,20 @@
       },
       "missed_move_context": {
         "miss_count": 0,
-        "latest": {},
+        "latest": {
+          "action": "SHORT",
+          "breakout": "confirmed_bearish_breakdown",
+          "coin": "MON",
+          "interaction": "above_support",
+          "probability": 0.7364,
+          "recorded_at": "2026-12-25 17:47:54",
+          "regime": "breakout",
+          "risk_reward_ratio": 1.68,
+          "score": 84.02,
+          "stage": "mtf_block",
+          "summary": "Thesis medium: Scalp short: breakdown/breakout is confirmed, countertrend scalp only, recent candles confirm.",
+          "ts": 1798201074.4018948
+        },
         "daily_top_mover_replay": {}
       },
       "playbook_distiller": {},
@@ -4847,7 +4873,7 @@
         "recent_trade_logic": "Thesis medium: strong support defense is holding beneath price; pre-event catalyst flow supports taking starter risk before full price confirmation; daily breakout is already confirmed | Expectancy: estimated win probability 95%; expected value +2.84R; uncertainty 22% | Structure: RANGING | Fib: Near swing high (fib 78.6\u2013100%) | RSI 65 | MACD bullish | F&G: Fear (31) | Crypto mode: RISK_ON / BULLISH | ATR high | News: 61/100 (EXTREME) | Catalyst: platform anchor + memory cycle + options implied move + analyst revision + analyst conviction | Candles: Spinning Top | Levels: At Support | Breakout: Confirmed Bullish Breakout | Book imbalance +0.08 | Map: auto neutral map; price is sitting in mapped demand; price is sitting in mapped supply; price is pressing mapped resistance | Narrative: headline flow is leaning bullish; catalyst checklist aligned: platform anchor + memory cycle + options implied move + analyst revision + analyst conviction \u2022 strong support defense is holding beneath price; pre-event catalyst flow supports taking starter risk before full price confirmation; daily breakout is already confirmed \u2022 auto neutral map; price is sitting in mapped demand; price is sitting in mapped supply; price is pressing mapped resistance"
       },
       "missed_move_context": {
-        "miss_count": 84,
+        "miss_count": 102,
         "latest": {},
         "daily_top_mover_replay": {}
       },
@@ -6132,7 +6158,7 @@
         "current_read": "No clean edge right now.",
         "next_unblock": "Wait for structure and execution quality to align.",
         "invalidation": "No clear invalidation level recorded yet.",
-        "playbook": "Range the edges only; wait for reclaim/breakdown confirmation before pressing.",
+        "playbook": "Wait for cleaner session structure, catalyst alignment, and cleaner fills.",
         "narrative": "No special narrative risk flagged.",
         "analog": "No strong analog edge recorded yet.",
         "recent_lesson": "No symbol-specific lesson recorded yet.",
@@ -6170,7 +6196,7 @@
         "current_read": "No clean edge right now.",
         "next_unblock": "Wait for structure and execution quality to align.",
         "invalidation": "No clear invalidation level recorded yet.",
-        "playbook": "Wait for cleaner session structure, catalyst alignment, and cleaner fills.",
+        "playbook": "Range the edges only; wait for reclaim/breakdown confirmation before pressing.",
         "narrative": "No special narrative risk flagged.",
         "analog": "No strong analog edge recorded yet.",
         "recent_lesson": "No symbol-specific lesson recorded yet.",
@@ -6398,7 +6424,7 @@
         "current_read": "No clean edge right now.",
         "next_unblock": "Wait for structure and execution quality to align.",
         "invalidation": "No clear invalidation level recorded yet.",
-        "playbook": "Wait for cleaner session structure, catalyst alignment, and cleaner fills.",
+        "playbook": "Range the edges only; wait for reclaim/breakdown confirmation before pressing.",
         "narrative": "No special narrative risk flagged.",
         "analog": "No strong analog edge recorded yet.",
         "recent_lesson": "No symbol-specific lesson recorded yet.",
@@ -6673,7 +6699,20 @@
       "missed_move_context": {
         "miss_count": 0,
         "latest": {},
-        "daily_top_mover_replay": {}
+        "daily_top_mover_replay": {
+          "blocked_at": "2026-12-26 02:11:08",
+          "blocked_stage": "mtf_block",
+          "coin": "SOL",
+          "conviction_entry_event": false,
+          "direction": "SHORT",
+          "event_budget_summary": "",
+          "move_pct": -0.412,
+          "news_catalyst_score": 0.0,
+          "news_event_score": 0.0,
+          "probability": 0.5258,
+          "score": 49.55,
+          "summary": "Thesis medium: Scalp short: breakdown/breakout is confirmed, countertrend scalp only, book pressure is short."
+        }
       },
       "playbook_distiller": {},
       "llm_referee": {}
@@ -6760,14 +6799,14 @@
       "asset_bucket": "equity",
       "tradable": true,
       "execution_mode": "tradable",
-      "asset_state": "OBSERVING",
+      "asset_state": "DATA_QUALITY_HOLD",
       "bias": "BULLISH",
       "action": "FLAT",
       "confidence": "LOW",
-      "score": 43.4,
+      "score": 47.6,
       "expectancy_probability": 0.5,
       "expectancy_expected_r": 0.0,
-      "live_price": 7410.15,
+      "live_price": 7410.3,
       "levels": {
         "support": 7350.0,
         "resistance": 7440.23125,
@@ -6776,7 +6815,7 @@
       },
       "dossier": {
         "current_read": "Thesis low: Raw score remained inside the no-trade zone",
-        "next_unblock": "Wait for structure and execution quality to align.",
+        "next_unblock": "live venue price is stale",
         "invalidation": "Lose 7,350.00",
         "playbook": "Buy pullbacks into support/demand; press harder after reclaim closes confirm.",
         "narrative": "Narrative flow is neutral",
@@ -7013,7 +7052,7 @@
         "recent_trade_logic": "Bearish trigger hit: live $189.28 crossed $189.51. \u2022 Bearish trigger hit: live $189.28 vs trigger $189.51. \u2022 auto bearish map; intraday breakdown is live; price is sitting in mapped demand"
       },
       "missed_move_context": {
-        "miss_count": 1,
+        "miss_count": 0,
         "latest": {
           "action": "LONG",
           "breakout": "confirmed_bullish_breakout",
@@ -7888,14 +7927,14 @@
       "asset_bucket": "equity",
       "tradable": true,
       "execution_mode": "tradable",
-      "asset_state": "ARMED",
+      "asset_state": "DATA_QUALITY_HOLD",
       "bias": "NEUTRAL",
       "action": "FLAT",
       "confidence": "HIGH",
       "score": 65.5,
       "expectancy_probability": 0.95,
-      "expectancy_expected_r": 2.557,
-      "live_price": 359.495,
+      "expectancy_expected_r": 2.506,
+      "live_price": 359.52,
       "levels": {
         "support": 355.0,
         "resistance": 365.0,
@@ -7904,7 +7943,7 @@
       },
       "dossier": {
         "current_read": "Thesis medium: strong support defense is holding beneath price; daily breakout is already confirmed; orderbook is aggressively defending support for longs",
-        "next_unblock": "Thesis medium: strong support defense is holding beneath price; daily breakout is already confirmed; orderbook is aggressively defending support for longs",
+        "next_unblock": "live venue price is stale",
         "invalidation": "No clear invalidation level recorded yet.",
         "playbook": "Range the edges only; wait for reclaim/breakdown confirmation before pressing.",
         "narrative": "Narrative flow is neutral",
