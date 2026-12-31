@@ -17,7 +17,7 @@
     },
     {
       "area": "Guard Stack",
-      "evidence": "Recent sample has 3738 directional ideas; 100% blocked and 0.0% executed.",
+      "evidence": "Recent sample has 3594 directional ideas; 100% blocked and 0.0% executed.",
       "fix": "Add per-guard counterfactual attribution: which blocks saved losses, which blocks missed winners, and which should be relaxed.",
       "priority": "P1",
       "title": "The guard stack blocks most directional ideas without ranking missed winners"
@@ -31,14 +31,14 @@
     },
     {
       "area": "Fundamental Context",
-      "evidence": "52% of recent directional ideas had no catalyst/news context and no social coverage.",
+      "evidence": "50% of recent directional ideas had no catalyst/news context and no social coverage.",
       "fix": "Make the morning scout book the source of truth for what deserves risk that day; demote out-of-radar names to observation.",
       "priority": "P1",
       "title": "Too many directional ideas have neither catalyst nor attention context"
     },
     {
       "area": "Signal Quality",
-      "evidence": "28% of sampled directional ideas were price-heavy without enough fundamental/attention score.",
+      "evidence": "26% of sampled directional ideas were price-heavy without enough fundamental/attention score.",
       "fix": "Keep the first-principles guard on, but measure the blocked cohort so we know if it improves precision.",
       "priority": "P2",
       "title": "Price-action-only ideas still appear in the directional stream"
@@ -51,141 +51,161 @@
       "title": "Capital is not yet aggressively avoiding the worst families"
     }
   ],
-  "generated_at": 1798722821,
+  "generated_at": 1798745185,
   "recent_decisions": {
-    "blocked_directional": 3738,
-    "blocked_directional_rate": 1.0,
+    "blocked_directional": 3589,
+    "blocked_directional_rate": 0.9986,
     "candidate_actions": {
-      "FLAT": 1262,
-      "LONG": 2746,
-      "SHORT": 992
+      "FLAT": 1406,
+      "LONG": 2751,
+      "SHORT": 843
     },
-    "decision_file_size_mb": 332.47,
-    "directional_decisions": 3738,
+    "decision_file_size_mb": 385.41,
+    "directional_decisions": 3594,
     "directional_stage_counts": [
       {
-        "count": 1180,
-        "rate": 0.3157,
+        "count": 1070,
+        "rate": 0.2977,
         "stage": "patient_execution_block"
       },
       {
-        "count": 713,
-        "rate": 0.1907,
-        "stage": "win_rate_context_guard_block"
-      },
-      {
-        "count": 609,
-        "rate": 0.1629,
+        "count": 707,
+        "rate": 0.1967,
         "stage": "mtf_block"
       },
       {
-        "count": 475,
-        "rate": 0.1271,
+        "count": 652,
+        "rate": 0.1814,
+        "stage": "win_rate_context_guard_block"
+      },
+      {
+        "count": 499,
+        "rate": 0.1388,
         "stage": "flat_no_trade"
       },
       {
-        "count": 381,
-        "rate": 0.1019,
+        "count": 309,
+        "rate": 0.086,
         "stage": "major_catalyst_watch"
       },
       {
-        "count": 178,
-        "rate": 0.0476,
+        "count": 175,
+        "rate": 0.0487,
         "stage": "data_reliability_block"
       },
       {
-        "count": 146,
-        "rate": 0.0391,
+        "count": 98,
+        "rate": 0.0273,
         "stage": "guardrails_flat"
       },
       {
-        "count": 27,
-        "rate": 0.0072,
+        "count": 36,
+        "rate": 0.01,
+        "stage": "first_principles_guard_block"
+      },
+      {
+        "count": 35,
+        "rate": 0.0097,
         "stage": "win_rate_guard_block"
       },
       {
-        "count": 24,
-        "rate": 0.0064,
-        "stage": "first_principles_guard_block"
+        "count": 5,
+        "rate": 0.0014,
+        "stage": "observation_only"
       },
       {
         "count": 4,
         "rate": 0.0011,
-        "stage": "core_long_short_suppressed"
+        "stage": "proactive_starter_micro_desk_block"
+      },
+      {
+        "count": 3,
+        "rate": 0.0008,
+        "stage": "missing_news_confirmation"
       },
       {
         "count": 1,
         "rate": 0.0003,
-        "stage": "missing_news_confirmation"
+        "stage": "core_long_short_suppressed"
       }
     ],
     "executed_directional": 0,
     "executed_directional_rate": 0.0,
     "final_actions": {
-      "FLAT": 3210,
-      "LONG": 998,
-      "SHORT": 792
+      "FLAT": 3215,
+      "LONG": 1118,
+      "SHORT": 667
     },
-    "low_context_directional_rate": 0.5171,
-    "missing_news_context_rate": 0.5171,
+    "low_context_directional_rate": 0.4975,
+    "missing_news_context_rate": 0.4975,
     "missing_social_coverage_rate": 1.0,
-    "price_only_directional_rate": 0.2755,
+    "price_only_directional_rate": 0.2641,
     "sampled_decisions": 5000,
     "stage_counts": [
       {
-        "count": 1725,
-        "rate": 0.345,
+        "count": 1892,
+        "rate": 0.3784,
         "stage": "flat_no_trade"
       },
       {
-        "count": 1180,
-        "rate": 0.236,
+        "count": 1070,
+        "rate": 0.214,
         "stage": "patient_execution_block"
       },
       {
-        "count": 713,
-        "rate": 0.1426,
-        "stage": "win_rate_context_guard_block"
-      },
-      {
-        "count": 609,
-        "rate": 0.1218,
+        "count": 707,
+        "rate": 0.1414,
         "stage": "mtf_block"
       },
       {
-        "count": 393,
-        "rate": 0.0786,
+        "count": 652,
+        "rate": 0.1304,
+        "stage": "win_rate_context_guard_block"
+      },
+      {
+        "count": 322,
+        "rate": 0.0644,
         "stage": "major_catalyst_watch"
       },
       {
-        "count": 178,
-        "rate": 0.0356,
+        "count": 175,
+        "rate": 0.035,
         "stage": "data_reliability_block"
       },
       {
-        "count": 146,
-        "rate": 0.0292,
+        "count": 98,
+        "rate": 0.0196,
         "stage": "guardrails_flat"
       },
       {
-        "count": 27,
-        "rate": 0.0054,
+        "count": 36,
+        "rate": 0.0072,
+        "stage": "first_principles_guard_block"
+      },
+      {
+        "count": 35,
+        "rate": 0.007,
         "stage": "win_rate_guard_block"
       },
       {
-        "count": 24,
-        "rate": 0.0048,
-        "stage": "first_principles_guard_block"
+        "count": 5,
+        "rate": 0.001,
+        "stage": "observation_only"
       },
       {
         "count": 4,
         "rate": 0.0008,
-        "stage": "core_long_short_suppressed"
+        "stage": "proactive_starter_micro_desk_block"
+      },
+      {
+        "count": 3,
+        "rate": 0.0006,
+        "stage": "missing_news_confirmation"
       },
       {
         "count": 1,
         "rate": 0.0002,
-        "stage": "missing_news_confirmation"
+        "stage": "core_long_short_suppressed"
       }
     ]
   },
@@ -218,12 +238,12 @@
   ],
   "status": "ATTENTION_REQUIRED",
   "summary": {
-    "blocked_directional_rate": 1.0,
+    "blocked_directional_rate": 0.9986,
     "closed_trades": 1449,
-    "directional_sample": 3738,
+    "directional_sample": 3594,
     "finding_count": 7,
     "headline": "Win-rate target is not being controlled by a promotion gate",
-    "low_context_directional_rate": 0.5171,
+    "low_context_directional_rate": 0.4975,
     "median_hold_minutes": 104.0,
     "pnl_usd": -192.22,
     "win_rate": 0.4396
