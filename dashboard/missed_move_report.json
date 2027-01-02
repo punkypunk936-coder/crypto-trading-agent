@@ -1,5 +1,8 @@
 {
-  "classifications": {},
+  "classifications": {
+    "CORRECT_PASS": 60,
+    "MISSED_WIN": 78
+  },
   "daily_top_mover_replay": {
     "lessons": [
       "PUMP moved -8.93% after a blocked SHORT candidate; consider whether an event starter should have been opened before confirmation."
@@ -49,32 +52,46 @@
         "summary": "win-rate recovery blocks SHORT: needs fundamentals, attention, and flow to line up"
       },
       {
-        "blocked_at": "2027-01-02 08:06:59",
-        "blocked_stage": "data_reliability_block",
-        "coin": "VVV",
+        "blocked_at": "2027-01-02 14:09:46",
+        "blocked_stage": "first_principles_guard_block",
+        "coin": "DELL",
         "conviction_entry_event": false,
-        "direction": "LONG",
+        "direction": "SHORT",
         "event_budget_summary": "",
-        "move_pct": 2.188,
+        "move_pct": -3.954,
         "news_catalyst_score": 0.0,
         "news_event_score": 0.0,
-        "probability": 0.9213,
-        "score": 98.09,
-        "summary": "live venue price is stale"
+        "probability": 0.7882,
+        "score": 98.13,
+        "summary": "first-principles guard: marginal SHORT needs stronger fundamentals/attention; Avoid SHORT score over 35: 57% WR, $-0.65."
       },
       {
-        "blocked_at": "2027-01-02 05:44:06",
+        "blocked_at": "2027-01-02 09:05:54",
         "blocked_stage": "patient_execution_block",
         "coin": "LITE",
         "conviction_entry_event": false,
         "direction": "SHORT",
         "event_budget_summary": "",
-        "move_pct": -2.084,
+        "move_pct": -2.59,
         "news_catalyst_score": 3.37,
         "news_event_score": 3.37,
-        "probability": 0.8022,
-        "score": 100.0,
-        "summary": "Thesis medium: Scalp short: structure flipped down, recent candles confirm, daily map permits the short."
+        "probability": 0.7787,
+        "score": 98.16,
+        "summary": "Thesis medium: Scalp short: structure flipped down, daily map permits the short, score is close enough for a tactical short."
+      },
+      {
+        "blocked_at": "2027-01-02 11:57:34",
+        "blocked_stage": "win_rate_context_guard_block",
+        "coin": "VVV",
+        "conviction_entry_event": false,
+        "direction": "LONG",
+        "event_budget_summary": "",
+        "move_pct": 2.063,
+        "news_catalyst_score": 0.0,
+        "news_event_score": 0.0,
+        "probability": 0.7601,
+        "score": 92.12,
+        "summary": "win-rate recovery blocks LONG: needs fundamentals, attention, and flow to line up"
       }
     ],
     "top_movers": [
@@ -123,6 +140,28 @@
         "start_ts": 1798831302.233309
       },
       {
+        "coin": "DELL",
+        "direction": "SHORT",
+        "end_at": "2027-01-02 14:09:46",
+        "end_price": 342.6,
+        "end_ts": 1798879186.430115,
+        "move_pct": -3.954,
+        "start_at": "2027-01-02 01:16:05",
+        "start_price": 356.705,
+        "start_ts": 1798832765.43809
+      },
+      {
+        "coin": "LITE",
+        "direction": "SHORT",
+        "end_at": "2027-01-02 11:50:36",
+        "end_price": 587.605,
+        "end_ts": 1798870836.3726552,
+        "move_pct": -2.59,
+        "start_at": "2027-01-02 00:54:49",
+        "start_price": 603.23,
+        "start_ts": 1798831489.3884852
+      },
+      {
         "coin": "NEAR",
         "direction": "SHORT",
         "end_at": "2027-01-02 03:32:45",
@@ -136,55 +175,282 @@
       {
         "coin": "VVV",
         "direction": "LONG",
-        "end_at": "2027-01-02 08:06:59",
-        "end_price": 36.236,
-        "end_ts": 1798857419.5151849,
-        "move_pct": 2.188,
+        "end_at": "2027-01-02 11:57:34",
+        "end_price": 36.1915,
+        "end_ts": 1798871254.976485,
+        "move_pct": 2.063,
         "start_at": "2027-01-02 06:32:50",
         "start_price": 35.46,
         "start_ts": 1798851770.694619
-      },
-      {
-        "coin": "LITE",
-        "direction": "SHORT",
-        "end_at": "2027-01-02 05:44:06",
-        "end_price": 590.66,
-        "end_ts": 1798848846.121289,
-        "move_pct": -2.084,
-        "start_at": "2027-01-02 00:54:49",
-        "start_price": 603.23,
-        "start_ts": 1798831489.3884852
-      },
-      {
-        "coin": "BE",
-        "direction": "SHORT",
-        "end_at": "2027-01-02 06:06:53",
-        "end_price": 199.945,
-        "end_ts": 1798850213.585662,
-        "move_pct": -1.904,
-        "start_at": "2027-01-02 02:37:46",
-        "start_price": 203.825,
-        "start_ts": 1798837666.7973492
       }
     ]
   },
   "data_dir": "/Users/manvinderarora/Library/Application Support/crypto_trading_agent_runtime",
-  "decision_rows": 981,
-  "episodes": 956,
-  "generated_at": 1798857435,
+  "decision_rows": 1565,
+  "episodes": 1540,
+  "generated_at": 1798879221,
   "horizon_minutes": 720,
   "interval": "5m",
-  "labeled_episodes": 0,
-  "recent_missed_moves": [],
+  "labeled_episodes": 138,
+  "recent_missed_moves": [
+    {
+      "action": "LONG",
+      "breakout": "confirmed_bullish_breakout",
+      "coin": "VVV",
+      "interaction": "at_support",
+      "probability": 0.9155,
+      "recorded_at": "2027-01-02 11:32:03",
+      "regime": "mixed",
+      "risk_reward_ratio": 2.6,
+      "score": 98.13,
+      "stage": "win_rate_context_guard_block",
+      "summary": "win-rate recovery blocks LONG: needs fundamentals, attention, and flow to line up",
+      "ts": 1798869723.011778
+    },
+    {
+      "action": "LONG",
+      "breakout": "confirmed_bullish_breakout",
+      "coin": "VVV",
+      "interaction": "at_support",
+      "probability": 0.8025,
+      "recorded_at": "2027-01-02 08:29:18",
+      "regime": "momentum",
+      "risk_reward_ratio": 2.27,
+      "score": 96.03,
+      "stage": "win_rate_context_guard_block",
+      "summary": "win-rate recovery blocks LONG: needs fundamentals, attention, and flow to line up",
+      "ts": 1798858758.633641
+    },
+    {
+      "action": "LONG",
+      "breakout": "confirmed_bullish_breakout",
+      "coin": "VVV",
+      "interaction": "at_resistance",
+      "probability": 0.8424,
+      "recorded_at": "2027-01-02 08:25:51",
+      "regime": "momentum",
+      "risk_reward_ratio": 1.87,
+      "score": 96.0,
+      "stage": "win_rate_context_guard_block",
+      "summary": "win-rate recovery blocks LONG: needs fundamentals, attention, and flow to line up",
+      "ts": 1798858551.028366
+    },
+    {
+      "action": "LONG",
+      "breakout": "confirmed_bullish_breakout",
+      "coin": "VVV",
+      "interaction": "at_support",
+      "probability": 0.854,
+      "recorded_at": "2027-01-02 08:21:36",
+      "regime": "momentum",
+      "risk_reward_ratio": 2.62,
+      "score": 98.15,
+      "stage": "win_rate_context_guard_block",
+      "summary": "win-rate recovery blocks LONG: needs fundamentals, attention, and flow to line up",
+      "ts": 1798858296.3121002
+    },
+    {
+      "action": "LONG",
+      "breakout": "confirmed_bullish_breakout",
+      "coin": "VVV",
+      "interaction": "at_support",
+      "probability": 1.0,
+      "recorded_at": "2027-01-02 08:18:18",
+      "regime": "momentum",
+      "risk_reward_ratio": 1.99,
+      "score": 100.0,
+      "stage": "win_rate_context_guard_block",
+      "summary": "win-rate recovery blocks LONG: needs fundamentals, attention, and flow to line up",
+      "ts": 1798858098.631018
+    },
+    {
+      "action": "LONG",
+      "breakout": "confirmed_bullish_breakout",
+      "coin": "VVV",
+      "interaction": "at_support",
+      "probability": 0.754,
+      "recorded_at": "2027-01-02 08:14:31",
+      "regime": "momentum",
+      "risk_reward_ratio": 1.97,
+      "score": 93.11,
+      "stage": "win_rate_context_guard_block",
+      "summary": "win-rate recovery blocks LONG: needs fundamentals, attention, and flow to line up",
+      "ts": 1798857871.551876
+    },
+    {
+      "action": "LONG",
+      "breakout": "confirmed_bullish_breakout",
+      "coin": "VVV",
+      "interaction": "at_resistance",
+      "probability": 0.7196,
+      "recorded_at": "2027-01-02 08:10:44",
+      "regime": "momentum",
+      "risk_reward_ratio": 2.19,
+      "score": 93.37,
+      "stage": "win_rate_context_guard_block",
+      "summary": "win-rate recovery blocks LONG: needs fundamentals, attention, and flow to line up",
+      "ts": 1798857644.541975
+    },
+    {
+      "action": "LONG",
+      "breakout": "confirmed_bullish_breakout",
+      "coin": "VVV",
+      "interaction": "at_support",
+      "probability": 0.9213,
+      "recorded_at": "2027-01-02 08:06:59",
+      "regime": "momentum",
+      "risk_reward_ratio": 2.1,
+      "score": 98.09,
+      "stage": "data_reliability_block",
+      "summary": "live venue price is stale",
+      "ts": 1798857419.5151849
+    },
+    {
+      "action": "LONG",
+      "breakout": "confirmed_bullish_breakout",
+      "coin": "VVV",
+      "interaction": "at_support",
+      "probability": 0.7878,
+      "recorded_at": "2027-01-02 08:03:17",
+      "regime": "momentum",
+      "risk_reward_ratio": 2.42,
+      "score": 96.07,
+      "stage": "win_rate_context_guard_block",
+      "summary": "win-rate recovery blocks LONG: needs fundamentals, attention, and flow to line up",
+      "ts": 1798857197.7808452
+    },
+    {
+      "action": "LONG",
+      "breakout": "confirmed_bullish_breakout",
+      "coin": "VVV",
+      "interaction": "at_support",
+      "probability": 0.8456,
+      "recorded_at": "2027-01-02 07:59:24",
+      "regime": "momentum",
+      "risk_reward_ratio": 1.96,
+      "score": 96.0,
+      "stage": "win_rate_context_guard_block",
+      "summary": "win-rate recovery blocks LONG: needs fundamentals, attention, and flow to line up",
+      "ts": 1798856964.7213922
+    }
+  ],
   "summary": {
     "bad_trade_count": 0,
-    "correct_pass_count": 0,
+    "correct_pass_count": 60,
     "good_trade_count": 0,
-    "missed_win_count": 0
+    "missed_win_count": 78
   },
   "target_r": 0.25,
-  "top_blockers": [],
-  "top_missed_assets": [],
-  "top_missed_families": [],
-  "top_missed_stages": []
+  "top_blockers": [
+    {
+      "blocker": "price moved too far since the conviction snapshot",
+      "misses": 40
+    },
+    {
+      "blocker": "win-rate recovery blocks LONG: needs fundamentals, attention, and flow to line up",
+      "misses": 32
+    },
+    {
+      "blocker": "RL tightened LONG threshold to \u226569 (absorption trap)",
+      "misses": 2
+    },
+    {
+      "blocker": "live venue price is stale",
+      "misses": 2
+    },
+    {
+      "blocker": "Long wait: chart is moving, but the driver is not strong yet.",
+      "misses": 1
+    },
+    {
+      "blocker": "win-rate recovery blocks SHORT: needs fundamentals, attention, and flow to line up",
+      "misses": 1
+    }
+  ],
+  "top_missed_assets": [
+    {
+      "coin": "VVV",
+      "misses": 26
+    },
+    {
+      "coin": "XMR",
+      "misses": 14
+    },
+    {
+      "coin": "ALGO",
+      "misses": 11
+    },
+    {
+      "coin": "PUMP",
+      "misses": 10
+    },
+    {
+      "coin": "NEAR",
+      "misses": 7
+    },
+    {
+      "coin": "MORPHO",
+      "misses": 4
+    },
+    {
+      "coin": "ENA",
+      "misses": 3
+    },
+    {
+      "coin": "LINK",
+      "misses": 1
+    }
+  ],
+  "top_missed_families": [
+    {
+      "family": "VVV:LONG",
+      "misses": 26
+    },
+    {
+      "family": "XMR:LONG",
+      "misses": 14
+    },
+    {
+      "family": "ALGO:LONG",
+      "misses": 11
+    },
+    {
+      "family": "PUMP:LONG",
+      "misses": 9
+    },
+    {
+      "family": "NEAR:LONG",
+      "misses": 7
+    },
+    {
+      "family": "ENA:LONG",
+      "misses": 3
+    },
+    {
+      "family": "MORPHO:LONG",
+      "misses": 3
+    },
+    {
+      "family": "LINK:SHORT",
+      "misses": 1
+    }
+  ],
+  "top_missed_stages": [
+    {
+      "misses": 42,
+      "stage": "data_reliability_block"
+    },
+    {
+      "misses": 33,
+      "stage": "win_rate_context_guard_block"
+    },
+    {
+      "misses": 2,
+      "stage": "guardrails_flat"
+    },
+    {
+      "misses": 1,
+      "stage": "patient_execution_block"
+    }
+  ]
 }
